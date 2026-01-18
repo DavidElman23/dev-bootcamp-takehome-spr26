@@ -3,12 +3,15 @@
 #Picture {
     height: 80px;
     width: auto;
-    border-radius: 45px
+    border-radius: 45px;
+    border: 2px solid black;
+    margin-top: 5px;
+    box-shadow: 8px 8px 3px darkblue;
 }
 
 .logo {
-    height: 30px;
-    width: 30px;
+    height: 25px;
+    width: 25px
 }
 
 #card-style{
@@ -18,6 +21,9 @@
     font-size: 18px;
     list-style-position: inside;
     border: 3px solid black;
+    line-height: 1.4;
+    max-width: 85%;
+    margin: 0 auto;
 }
 
 #title {
@@ -25,6 +31,18 @@
 }
 
 #global {
-    background-color: #BAF0AA
+    background-color: #BAF0AA;
+    font-family: monospace;
+    font-size: 15px;
+    line-height: 1.8;
 }
 
+.classes ul{
+    opacity: 0;
+    transform:translateY(-10px);
+}
+
+.classes[open] ul {
+    opacity: 1;
+    transform: translateY(0px);
+}
