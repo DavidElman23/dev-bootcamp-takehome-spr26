@@ -3,9 +3,28 @@
 #Picture {
     height: 80px;
     width: auto;
+    border-radius: 45px
 }
 
 .logo {
     height: 30px;
     width: 30px;
 }
+
+#card-style{
+    background-color: #BDAAF0;
+    text-align: center;
+    text-shadow: 0px 0px 1px white;
+    font-size: 18px;
+    list-style-position: inside;
+    border: 3px solid black;
+}
+
+#title {
+    text-align: center
+}
+
+#global {
+    background-color: #BAF0AA
+}
+
